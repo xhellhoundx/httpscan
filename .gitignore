@@ -1,0 +1,8 @@
+# Dev stuff
+info-dev/
+
+# Python
+__pycache__/
+*.pyc
+
+venv/
